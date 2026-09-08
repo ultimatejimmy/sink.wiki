@@ -21,7 +21,7 @@ Answers to common questions and troubleshooting steps for Sink.
 ## Synchronization Issues
 
 ### Progress is not syncing between two devices
-1. **Verify Username**: On both devices, open **Tools &rarr; Sink &rarr; Account Settings**. Verify that the **Username** and **Server URL** are identical.
+1. **Verify Server URL**: On both devices, open **Tools &rarr; Sink &rarr; Account Settings**. Verify that the **Server URL** matches on both devices.
 2. **Perform Manual Sync**: Tap **Tools &rarr; Sink &rarr; Sync Now** on Device A, wait 2 seconds, then tap **Sync Now** on Device B.
 3. **File Format & Matching**:
    - If Device A is reading an `.epub` and Device B is reading a `.mobi` or `.kepub`, ensure the book's metadata (Title and Authors) matches.

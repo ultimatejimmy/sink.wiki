@@ -42,9 +42,9 @@ Sink implements a secure, ephemeral session broker between the e-reader and the 
 - If the session expires without being claimed, the server returns `HTTP 404 Not Found`.
 
 ### 3. Browser Confirmation (`POST /api/session/:id/submit`)
-- When the user visits the Worker's root URL (`/`), the server serves a responsive mobile-friendly web dashboard.
-- The user inputs the 6-character code and optional username (defaults to `primary_reader`).
-- The backend verifies the session, creates or retrieves the user in Cloudflare D1, and stores the session state as `ready`.
+- When the user visits the Worker's root URL (`/`), the server serves a clean mobile-friendly web dashboard.
+- The user only inputs the 6-character code. No username, password, or account configuration is required.
+- The backend automatically assigns the device to the server's primary sync library and marks the session as `ready`.
 
 ### 4. Credential Delivery & Handshake Completion
 - On the next poll tick, the backend delivers:
@@ -52,7 +52,6 @@ Sink implements a secure, ephemeral session broker between the e-reader and the 
   {
     "success": true,
     "status": "ready",
-    "username": "primary_reader",
     "userkey": "sink_key_xxxxxxxx",
     "server_url": "https://sink.<your-subdomain>.workers.dev"
   }
@@ -63,24 +62,21 @@ Sink implements a secure, ephemeral session broker between the e-reader and the 
 
 ## Multi-Device Synchronization
 
-Sink is designed to synchronize any number of e-readers and mobile devices under the same reading library:
+Sink is designed to synchronize any number of e-readers and mobile devices seamlessly under your private server:
 
-- When pairing your second, third, or subsequent device, use the **same username** in the browser pairing portal.
-- Sink will automatically assign the persistent account `sync_key` to each new device.
-- All devices associated with that username share the same reading progress records and book library.
+- Simply repeat the 6-character pairing process for each device you want to connect.
+- Every device paired through your Worker automatically joins the same shared reading library.
+- There are no usernames to create, remember, or coordinate across devices.
 
 ---
 
-## Manual Pairing (Optional)
+## Manual Configuration (Optional)
 
-If your e-reader is on an isolated network or you prefer manual configuration:
-1. Navigate to your Worker URL in a browser.
-2. Under the pairing card, use the **Account Management** tab to register or view your credentials.
-3. On the e-reader, go to **Tools &rarr; Sink &rarr; Account Settings**.
-4. Manually fill in:
+If your e-reader is on an isolated network or you prefer manual setup:
+1. On the e-reader, go to **Tools &rarr; Sink &rarr; Account Settings**.
+2. Configure:
    - **Server URL**: `https://sink.<your-subdomain>.workers.dev`
-   - **Username**: Your chosen username
-   - **Userkey**: Your account key/password
+   - **Userkey / Key**: Your private server sync key
 
 ---
 

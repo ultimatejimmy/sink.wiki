@@ -50,19 +50,18 @@ Restart KOReader once the plugin is in place.
 
 1. Open your Worker URL in a web browser on your phone or PC.
 2. Enter the **6-character code** shown on your e-reader.
-3. *(Optional)* Enter an account username (defaults to `primary_reader`).
-4. Tap **Connect E-Reader**.
-5. Your e-reader screen will automatically update, confirm pairing, save authentication credentials, and activate synchronization!
+3. Tap **Connect E-Reader**.
+4. Your e-reader screen will automatically update, confirm pairing, save authentication credentials, and activate synchronization!
 
 ---
 
 ## Step 5: Pair Additional Devices
 
 To sync multiple devices (e.g., Kindle Paperwhite and Android phone):
-1. Install `sink.koplugin` on the second device.
+1. Install `sink.koplugin` on your second device.
 2. Open **Tools** &rarr; **Sink** &rarr; **Pair Device (Phone/PC)**.
-3. On your phone/PC browser, enter the code from the second device using the **same username**.
-4. Both devices are now linked to the same cloud library!
+3. Enter the new code in your browser and tap **Connect E-Reader**.
+4. Both devices are now linked to the same cloud library automatically!
 
 ---
 
