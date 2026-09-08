@@ -1,4 +1,4 @@
-# 04. KOReader Plugin Installation
+# 4. KOReader Plugin Installation
 
 The `sink.koplugin` user plugin runs on KOReader across all supported e-readers, tablets, and desktop systems. It requires no external dependencies and hooks seamlessly into KOReader's menu and event systems.
 
@@ -21,9 +21,23 @@ To install the plugin, copy the entire `sink.koplugin` folder into your device's
 
 ---
 
-## Step-by-Step Installation
+## Installation Methods
 
-### Step 1: Obtain the Plugin Folder
+### Method 1: Via Storefront (Recommended)
+
+If you have the [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) plugin installed on your KOReader device:
+
+1. Open KOReader and tap the top menu.
+2. Navigate to **Tools** &rarr; **Storefront** (or your Storefront menu entry).
+3. Search or browse for **Sink**.
+4. Tap **Install**.
+5. Restart KOReader when prompted.
+
+---
+
+### Method 2: Manual Installation
+
+#### Step 1: Obtain the Plugin Folder
 You can obtain the `sink.koplugin` directory by:
 - Downloading the latest release `.zip` from the [Releases](https://github.com/ultimatejimmy/sink/releases) page and extracting `sink.koplugin`.
 - Or cloning the repository and copying the `sink.koplugin` directory directly.
@@ -39,13 +53,13 @@ sink.koplugin/
 └── languages/              # Translations (.po files for 20 languages)
 ```
 
-### Step 2: Transfer to Your Device
+#### Step 2: Transfer to Your Device
 1. Connect your e-reader to your computer via USB (or transfer via SFTP/FTP/Calibre content server).
-2. Open the file browser on your computer and locate the `koreader/plugins/` directory on your e-reader's storage.
+2. Open the file browser on your computer and locate the `koreader/plugins/` directory on your e-reader's storage (see directory table above).
 3. Paste the entire `sink.koplugin` folder into `plugins/`.
 4. Safely eject the device from your computer.
 
-### Step 3: Restart KOReader
+#### Step 3: Restart KOReader
 1. On your device, exit and restart KOReader (or restart the e-reader).
 2. Once KOReader starts, tap the top menu bar.
 3. Navigate to **Tools** (the wrench/gear icon).
@@ -76,4 +90,4 @@ Under **Tools &rarr; Sink**:
 
 ---
 
-[&larr; 03. Backend Deployment](03-Backend-Deployment) | [Next: 05. Device Pairing &rarr;](05-Device-Pairing)
+[&larr; 3. Backend Deployment](3-Backend-Deployment) | [Next: 5. Device Pairing &rarr;](5-Device-Pairing)

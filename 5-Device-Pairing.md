@@ -1,4 +1,4 @@
-# 05. Device Pairing
+# 5. Device Pairing
 
 Sink's **Zero-Password Device Pairing** mechanism allows you to connect an e-reader to your private sync server in seconds, completely avoiding the frustration of typing complex passwords or URLs on slow e-ink keyboards.
 
@@ -67,7 +67,7 @@ Sink is designed to synchronize any number of e-readers and mobile devices under
 
 - When pairing your second, third, or subsequent device, use the **same username** in the browser pairing portal.
 - Sink will automatically assign the persistent account `sync_key` to each new device.
-- All devices associated with that username share the same reading progress records, book library, and X-Ray annotations.
+- All devices associated with that username share the same reading progress records and book library.
 
 ---
 
@@ -84,4 +84,4 @@ If your e-reader is on an isolated network or you prefer manual configuration:
 
 ---
 
-[&larr; 04. KOReader Plugin Installation](04-KOReader-Plugin-Installation) | [Next: 06. Sync Features & Lifecycle &rarr;](06-Sync-Features-and-Lifecycle)
+[&larr; 4. KOReader Plugin Installation](4-KOReader-Plugin-Installation) | [Next: 6. Sync Features & Lifecycle &rarr;](6-Sync-Features-and-Lifecycle)

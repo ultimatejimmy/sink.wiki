@@ -1,4 +1,4 @@
-# 03. Backend Deployment
+# 3. Backend Deployment
 
 The Sink backend runs as a serverless Cloudflare Worker powered by [Hono](https://hono.dev/) and [Cloudflare D1](https://developers.cloudflare.com/d1/). It requires no virtual machine, no container management, and no operating system maintenance.
 
@@ -86,7 +86,6 @@ Sink uses Cloudflare D1 (serverless SQLite at the edge). **No manual SQL migrati
 - `progress`: Stores document reading progress, percentage, last updated timestamp, title, authors, and canonical book keys.
 - `devices`: Tracks connected e-readers and client platforms associated with user accounts.
 - `pairing_sessions`: Stores ephemeral 6-character pairing codes, expiration timestamps (10-minute TTL), and session state.
-- `xray_cache`: Stores shared book metadata, character mentions, and reading highlights across devices.
 
 ---
 
@@ -135,4 +134,4 @@ If you own a custom domain on Cloudflare (e.g. `sync.yourdomain.com`):
 
 ---
 
-[&larr; 02. Quick Start Guide](02-Quick-Start-Guide) | [Next: 04. KOReader Plugin Installation &rarr;](04-KOReader-Plugin-Installation)
+[&larr; 2. Quick Start Guide](2-Quick-Start-Guide) | [Next: 4. KOReader Plugin Installation &rarr;](4-KOReader-Plugin-Installation)

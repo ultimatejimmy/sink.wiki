@@ -1,6 +1,6 @@
-# 07. REST API Reference
+# 7. REST API Reference
 
-The Sink Cloudflare Worker backend exposes endpoints conforming to the KOReader Kosync REST specification, alongside extended endpoints for pairing sessions, cloud library management, and X-Ray caching.
+The Sink Cloudflare Worker backend exposes endpoints conforming to the KOReader Kosync REST specification, alongside extended endpoints for pairing sessions and cloud library management.
 
 ---
 
@@ -254,31 +254,4 @@ x-auth-key: my_secure_password
 
 ---
 
-## X-Ray Cache Endpoints
-
-### 1. Get X-Ray Cache
-```http
-GET /syncs/xray/:document_hash HTTP/1.1
-x-auth-user: my_user
-x-auth-key: my_secure_password
-```
-
-### 2. Upsert X-Ray Cache
-```http
-PUT /syncs/xray HTTP/1.1
-x-auth-user: my_user
-x-auth-key: my_secure_password
-Content-Type: application/json
-```
-- **Payload**:
-  ```json
-  {
-    "document": "e2fc714c4727ee9395f324cd2e7f331f",
-    "book_key": "dune::frank_herbert",
-    "cache_data": "{\"characters\":[...]}"
-  }
-  ```
-
----
-
-[&larr; 06. Sync Features & Lifecycle](06-Sync-Features-and-Lifecycle) | [Next: 08. Troubleshooting & FAQ &rarr;](08-Troubleshooting-and-FAQ)
+[&larr; 6. Sync Features & Lifecycle](6-Sync-Features-and-Lifecycle) | [Next: 8. Troubleshooting & FAQ &rarr;](8-Troubleshooting-and-FAQ)

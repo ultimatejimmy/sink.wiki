@@ -1,4 +1,4 @@
-# 08. Troubleshooting & FAQ
+# 8. Troubleshooting & FAQ
 
 Answers to common questions and troubleshooting steps for Sink.
 
@@ -68,4 +68,4 @@ Yes:
 
 ---
 
-[&larr; 07. REST API Reference](07-REST-API-Reference) | [Back to Home &rarr;](Home)
+[&larr; 7. REST API Reference](7-REST-API-Reference) | [Back to Home &rarr;](Home)

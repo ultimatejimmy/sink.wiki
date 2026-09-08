@@ -1,4 +1,4 @@
-# 01. Project Overview
+# 1. Project Overview
 
 ## Introduction
 
@@ -47,7 +47,7 @@ Sink is composed of two primary modules working in tandem:
 |       | - Users & Password Hashes                   |       |
 |       | - Reading Progress & Metadata               |       |
 |       | - Ephemeral Pairing Sessions                |       |
-|       | - Device Registry & X-Ray Cache             |       |
+|       | - Device Registry                           |       |
 |       +---------------------------------------------+       |
 +-------------------------------------------------------------+
                                ^
@@ -71,7 +71,6 @@ Sink is composed of two primary modules working in tandem:
 | **Offline Handling** | Can hang or trigger KOReader network popups | Safe `NetworkMgr:isOnline()` checks |
 | **Background Sync** | May disrupt reading flow with toasts | Completely silent background operations |
 | **Multi-Device Tracking** | Minimal progress table | Explicit device tracking & library view |
-| **X-Ray / Metadata Sync** | Unsupported | Supported via `/syncs/xray` and book keys |
 
 ---
 
@@ -88,4 +87,4 @@ There are no Redis caches, external message queues, or standalone SQL servers to
 
 ---
 
-[Home](Home) | [Next: 02. Quick Start Guide &rarr;](02-Quick-Start-Guide)
+[Home](Home) | [Next: 2. Quick Start Guide &rarr;](2-Quick-Start-Guide)

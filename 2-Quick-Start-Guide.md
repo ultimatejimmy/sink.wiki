@@ -1,4 +1,4 @@
-# 02. Quick Start Guide
+# 2. Quick Start Guide
 
 Get Sink running and syncing your reading progress across all your devices in 5 minutes.
 
@@ -26,12 +26,14 @@ Get Sink running and syncing your reading progress across all your devices in 5 
 
 ## Step 2: Install the KOReader Plugin
 
-1. Download or copy the `sink.koplugin` folder from the repository:
-   - **Kindle**: `/mnt/us/koreader/plugins/sink.koplugin/`
-   - **Kobo**: `.kobo/koreader/plugins/sink.koplugin/`
-   - **Android**: `/sdcard/koreader/plugins/sink.koplugin/`
-   - **Desktop (Linux/macOS/Windows)**: `<koreader-dir>/plugins/sink.koplugin/`
-2. Fully restart KOReader on your device.
+- **Via Storefront (Easiest)**: If you have [Storefront](https://github.com/ultimatejimmy/storefront.koplugin) installed, open **Tools &rarr; Storefront**, search for **Sink**, and tap **Install**.
+- **Manual Installation**: Copy the `sink.koplugin` folder from the repository to your device:
+  - **Kindle**: `/mnt/us/koreader/plugins/sink.koplugin/`
+  - **Kobo**: `.kobo/koreader/plugins/sink.koplugin/`
+  - **Android**: `/sdcard/koreader/plugins/sink.koplugin/`
+  - **Desktop (Linux/macOS/Windows)**: `<koreader-dir>/plugins/sink.koplugin/`
+
+Restart KOReader once the plugin is in place.
 
 ---
 
@@ -73,4 +75,4 @@ To verify that sync is working:
 
 ---
 
-[&larr; 01. Project Overview](01-Project-Overview) | [Next: 03. Backend Deployment &rarr;](03-Backend-Deployment)
+[&larr; 1. Project Overview](1-Project-Overview) | [Next: 3. Backend Deployment &rarr;](3-Backend-Deployment)

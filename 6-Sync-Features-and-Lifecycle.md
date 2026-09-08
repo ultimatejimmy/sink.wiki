@@ -1,4 +1,4 @@
-# 06. Sync Features & Lifecycle
+# 6. Sync Features & Lifecycle
 
 `sink.koplugin` is architected to operate quietly in the background, minimizing e-ink battery consumption and eliminating interruptions while reading.
 
@@ -59,12 +59,4 @@ Sink overcomes this with **Smart Book Matching**:
 
 ---
 
-## Cross-Device X-Ray Cache
-
-Sink includes edge storage for book metadata and X-Ray annotations:
-- When a book's terms, characters, or summaries are parsed on one device, the cache is uploaded via `/syncs/xray`.
-- Secondary devices retrieve the cached X-Ray dataset upon opening the book, eliminating the need to re-parse large EPUBs or PDFs locally on slower e-ink processors.
-
----
-
-[&larr; 05. Device Pairing](05-Device-Pairing) | [Next: 07. REST API Reference &rarr;](07-REST-API-Reference)
+[&larr; 5. Device Pairing](5-Device-Pairing) | [Next: 7. REST API Reference &rarr;](7-REST-API-Reference)
